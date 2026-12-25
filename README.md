@@ -1,7 +1,3 @@
-Here is an updated and completed README file based on the R script and course context you provided.
-
----
-
 # Actuarial Modeling of Human Mortality: From Raw Data to Insurance Pricing
 
 This project applies the theoretical actuarial concepts from **Chapter 3 (ACTUF404: Assurance vie I)** to a real-world dataset. It demonstrates a complete pipeline, starting from raw demographic data, constructing an empirical life table, fitting and comparing classic mortality models, and finally, using the best-fit model to price a life insurance product.
